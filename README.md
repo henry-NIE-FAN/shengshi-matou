@@ -1,6 +1,6 @@
-# 小型程序员服务单页网站
+# 省事码头
 
-这是一个用于展示闲鱼小型程序员服务的纯静态单页网站，适合介绍 Python 自动化、Excel 表格整理、网页公开数据采集、批量处理等服务。页面包含服务介绍、价格参考、服务选择器、自动生成咨询模板、合作流程、演示案例、服务边界和常见问题。
+省事码头是一个用于展示闲鱼小型程序员服务的纯静态单页网站，适合介绍 Python 自动化、Excel 表格整理、网页公开数据采集、批量处理等服务。页面包含服务介绍、价格参考、服务选择器、自动生成咨询模板、合作流程、演示案例、服务边界和常见问题。
 
 页面带有轻动态功能：用户选择服务后，会自动生成咨询模板、参考套餐和建议补充材料；补充说明会写入模板；选择内容会自动保存在当前浏览器，方便客户回到页面继续复制。
 
@@ -49,7 +49,7 @@ http://localhost:8000
 
 ```bash
 git add index.html styles.css script.js README.md
-git commit -m "Create service landing page"
+git commit -m "Create 省事码头 landing page"
 git branch -M main
 git remote add origin https://github.com/你的用户名/你的仓库名.git
 git push -u origin main

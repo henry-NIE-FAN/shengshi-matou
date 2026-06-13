@@ -125,6 +125,13 @@ h3 {
   font-size: 1.05rem;
 }
 
+.hero-service-line {
+  margin: 1rem 0 0;
+  color: var(--primary-dark);
+  font-size: clamp(1.15rem, 5vw, 1.65rem);
+  font-weight: 900;
+}
+
 .hero-actions,
 .footer-actions {
   display: flex;
@@ -453,6 +460,13 @@ summary {
   padding: 2.5rem 1rem 3rem;
   color: #dbe7ff;
   background: linear-gradient(135deg, #10203f, #24215f 54%, #173c73);
+}
+
+.footer h2 {
+  width: min(1120px, 100%);
+  margin: 0 auto 0.75rem;
+  color: #ffffff;
+  font-size: 1.6rem;
 }
 
 .footer p,
